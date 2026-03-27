@@ -1,4 +1,4 @@
-# 🍰 Sweet Whisk Bakery
+# 🍰 Whisk-It Delights
 
 Artisanal homemade cakes website — fully client-side, portable on any PC.
 

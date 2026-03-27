@@ -1,7 +1,7 @@
-﻿{
-  "name": "sweet-whisk-bakery",
+{
+  "name": "whisk-it-delights",
   "version": "1.0.0",
-  "description": "Sweet Whisk Bakery - Artisanal homemade cakes website",
+  "description": "Whisk-It Delights - Artisanal homemade cakes website",
   "scripts": {
     "dev": "npx -y serve@latest -l 5050 .",
     "start": "npx -y serve@latest -l 5050 .",
