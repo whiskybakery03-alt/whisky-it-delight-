@@ -1,0 +1,10 @@
+﻿{
+  "name": "sweet-whisk-bakery",
+  "version": "1.0.0",
+  "description": "Sweet Whisk Bakery - Artisanal homemade cakes website",
+  "scripts": {
+    "dev": "npx -y serve@latest -l 5050 .",
+    "start": "npx -y serve@latest -l 5050 .",
+    "python": "python -m http.server 5050"
+  }
+}
